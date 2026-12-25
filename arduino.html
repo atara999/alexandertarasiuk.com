@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arduino Electronics Portfolio | Alexander Tarasiuk</title>
+<meta name="description" content="Alexander Tarasiuk, Electrical Engineering and Management student at McMaster University focused on power distribution and grid modernization.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html">
+      <span class="mono">AT</span>
+      <span class="brand-text"><strong>Alexander Tarasiuk</strong><small>Electrical Engineering</small></span>
+    </a>
+    <nav class="links">
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#work">Work</a>
+      <a href="index.html#publications">Research</a>
+      <a href="index.html#skills">Skills</a>
+    </nav>
+    <nav class="ext">
+      <a href="https://www.linkedin.com/in/-alexandertarasiuk" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="proj-hero hero" style="padding-bottom:80px">
+  <canvas class="grid-bg" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <a class="back" href="index.html#work">← All projects</a>
+    <p class="eyebrow"><span class="dash"></span>Personal project · Hardware</p>
+    <h1>Arduino Electronics Portfolio</h1>
+    <p class="lead">28 circuits built and debugged from scratch, covering motor control, sensing, and power regulation.</p>
+    <div class="facts"><div><h4>Role</h4><p>Solo build</p></div><div><h4>Tools</h4><p>Arduino, multimeter, soldering iron</p></div><div><h4>Focus</h4><p>PWM, motor drivers, sensors, power</p></div></div>
+  </div>
+</section>
+<section class="proj-body">
+  <div class="wrap prose">
+    <h2>Overview</h2>
+    <p>I worked through 28 circuit builds on my own to learn how electronics behave in practice. I planned each layout before wiring it and tested it stage by stage instead of building everything at once.</p>
+    <h2>What I built</h2>
+    <ul>
+      <li><b>Motor control:</b> PWM speed control for DC motors and stepper motor driving, with the driver wiring and current limits each motor needed</li>
+      <li><b>Sensing:</b> ultrasonic distance ranging and analog sensors, with raw readings calibrated in firmware into usable values</li>
+      <li><b>Power regulation:</b> voltage regulation and distribution across a shared supply feeding both logic and motors off one source</li>
+      <li><b>Prototyping:</b> every circuit proven on a breadboard first, then soldered into a final version</li>
+    </ul>
+    <div class="photo-slot">Photos of the builds coming soon</div>
+    <h2>How I debugged</h2>
+    <p>When a circuit didn't work, I traced the fault with a multimeter, checking voltages and continuity point by point instead of swapping parts by trial and error. That habit made the later, more complex builds much faster.</p>
+    <h2>What I took away</h2>
+    <p>Sharing one supply between motors and logic taught me the most. Motor current draw can pull the supply voltage down and reset a microcontroller, so regulation and layout matter as much as the code.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot">© 2026 Alexander Tarasiuk <a href="index.html">Back to home ↑</a></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

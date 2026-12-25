@@ -27,7 +27,6 @@
     </nav>
     <nav class="ext">
       <a href="https://www.linkedin.com/in/-alexandertarasiuk" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a href="mailto:tarasiua@mcmaster.ca">Email ↗</a>
     </nav>
   </div>
 </header>
@@ -35,30 +34,29 @@
 <main id="main">
 
 <section class="hero" id="top">
+  <canvas class="grid-bg" aria-hidden="true"></canvas>
   <div class="glow"></div>
   <div class="wrap hero-inner">
     <div class="hero-text">
       <p class="eyebrow"><span class="dash"></span>Power distribution · Hardware · Grid modernization</p>
-      <h1>I build things that keep the power flowing.</h1>
+      <h1>I build things that keep the <span class="rotate" data-words="power flowing|grid reliable|lights on|circuits working">power flowing</span>.</h1>
       <p class="lead">I'm a second-year Electrical Engineering &amp; Management student at McMaster University. I work across hands-on circuit design, distribution system modelling, and infrastructure research.</p>
       <div class="btns">
         <a class="btn" href="#work">Explore my work</a>
-        <a class="btn ghost" href="mailto:tarasiua@mcmaster.ca">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/-alexandertarasiuk" target="_blank" rel="noopener">Connect on LinkedIn</a>
       </div>
+      <div class="status"><span class="dot"></span>Open to co-op roles in power &amp; utilities</div>
     </div>
     <div class="hero-photo">
       <div class="arch"><img src="headshot.jpg" alt="Alexander Tarasiuk"></div>
-      <div class="chip c1"><strong>Hardware</strong><span>Arduino · PWM · Power regulation</span></div>
-      <div class="chip c2"><strong>Power systems</strong><span>OpenDSS · Python · MATLAB</span></div>
-      <div class="chip c3"><span class="dot"></span>Hamilton, Ontario, Canada</div>
     </div>
   </div>
 
   <div class="wrap stats">
-    <div><span class="num">10.5/12</span><span class="lbl">GPA at McMaster Engineering</span></div>
     <div><span class="num">28</span><span class="lbl">circuits built and debugged from scratch</span></div>
-    <div><span class="num">$11.3M</span><span class="lbl">airport program costed as an engineering intern</span></div>
-    <div><span class="num">329</span><span class="lbl">Ontario municipalities analyzed in TRB-accepted research</span></div>
+    <div><span class="num">329</span><span class="lbl">Ontario municipalities analyzed in my research</span></div>
+    <div><span class="num">TRB 2027</span><span class="lbl">co-authored paper accepted for presentation</span></div>
+    <div><span class="num">3</span><span class="lbl">seasons running my own landscaping business</span></div>
   </div>
 </section>
 
@@ -67,17 +65,25 @@
     <div class="side">
       <p class="kicker">Experience</p>
       <h2>Learning on real projects.</h2>
-      <p class="side-p">From costing an airport rehabilitation program to analyzing infrastructure funding across Ontario, plus a business I started myself.</p>
+      <p class="side-p">From infrastructure research and a student rover team to running a business I started myself.</p>
     </div>
     <div class="timeline">
+
+      <article class="item">
+        <div class="meta"><span>Sept 2026 — Present</span><span>Design team</span></div>
+        <h3>Business Subteam Member</h3>
+        <p class="org">McMaster Mars Rover Team</p>
+        <ul>
+          <li>Support the business side of McMaster's student Mars rover design team</li>
+        </ul>
+      </article>
 
       <article class="item">
         <div class="meta"><span>May 2026 — Present</span><span>Internship</span></div>
         <h3>Engineer Intern</h3>
         <p class="org">PTech Engineering Solutions Inc.</p>
         <ul>
-          <li>Assembled the costing spreadsheet for an <b>$11.3M airport rehabilitation program</b>, pairing each design layer with its unit rate</li>
-          <li>Wrote proposals to airports, municipalities, and companies, plus an <b>MTO presentation</b> on climate vulnerability</li>
+          <li>Wrote proposals to <b>airports, municipalities, and companies</b>, plus an <b>MTO presentation</b> on climate vulnerability</li>
         </ul>
       </article>
 
@@ -102,13 +108,33 @@
       </article>
 
       <article class="item">
-        <div class="meta"><span>Sept 2025 — Present</span><span>Leadership</span></div>
-        <h3>Finance Team &amp; 2nd Year Rep</h3>
+        <div class="meta"><span>Sept 2025 — Nov 2026</span><span>Leadership</span></div>
+        <h3>Second Year Representative</h3>
         <p class="org">McMaster Heavy Construction Student Chapter</p>
         <ul>
-          <li>Track sponsorship transactions and help plan Industry Night (<b>550+ attendees, 50+ firms</b>)</li>
+          <li>Tracked sponsorship transactions and helped plan Industry Night (<b>550+ attendees, 50+ firms</b>)</li>
         </ul>
       </article>
+
+      <article class="item">
+        <div class="meta"><span>Apr 2026 — Sept 2026</span><span>Leadership</span></div>
+        <h3>Welcome Week Representative</h3>
+        <p class="org">Faculty of Engineering, McMaster University</p>
+        <ul>
+          <li>Spoke on the All About Academics panel for <b>100+ first-year students</b> and built a shared bank of practice questions</li>
+        </ul>
+      </article>
+
+      <div class="other">
+        <h4>Other experience</h4>
+        <ul class="plain">
+          <li><span>Event Staff</span> McMaster University · Sept 2025 — Present</li>
+          <li><span>Supervisor</span> Elections Canada · Mar 2025 — Apr 2025</li>
+          <li><span>Automotive Sales</span> Canadian Tire · Sept 2024 — Dec 2024</li>
+          <li><span>Coach &amp; Camp Counsellor</span> Soccer World · Apr 2023 — Sept 2025</li>
+          <li><span>Financial Co-op</span> Carmens Group · Feb 2024 — Jun 2024</li>
+        </ul>
+      </div>
 
     </div>
   </div>
@@ -120,32 +146,50 @@
     <h2>Projects</h2>
     <div class="cards">
 
+      <a class="card link" href="launcher.html">
+        <span class="label">Design project · Real client</span>
+        <h3>Wheelchair-Mounted Tennis Ball Launcher</h3>
+        <p class="tools">Dual flywheels · Soldering · Decision matrices</p>
+        <p>An assistive launcher that lets a wheelchair user with limited hand dexterity play fetch with his service dog using one hand. Built under a $100 budget.</p>
+        <span class="more">View project →</span>
+      </a>
+
+      <a class="card link" href="claw.html">
+        <span class="label">Design project</span>
+        <h3>Robotic End Effector for Order Fulfillment</h3>
+        <p class="tools">CAD · Python · 3D printing · Quanser Q-Arm</p>
+        <p>A robotic claw refined over four design iterations to stop failed pickups in e-commerce order fulfillment. The final design roughly doubled surface friction.</p>
+        <span class="more">View project →</span>
+      </a>
+
+      <a class="card link" href="filtration.html">
+        <span class="label">Design project</span>
+        <h3>Water Filtration System</h3>
+        <p class="tools">Ansys Granta · Life cycle assessment</p>
+        <p>A filtration system for a contaminated-water scenario, designed to Canadian, NSF, and Ontario standards. I led material selection and the eco-audit.</p>
+        <span class="more">View project →</span>
+      </a>
+
+      <a class="card link" href="arduino.html">
+        <span class="label">Personal project</span>
+        <h3>Arduino Electronics Portfolio</h3>
+        <p class="tools">PWM · Motor control · Sensing · Power regulation</p>
+        <p>28 circuits built and debugged from scratch, from motor drivers sized to current limits to voltage regulation across a shared supply.</p>
+        <span class="more">View project →</span>
+      </a>
+
       <article class="card">
         <span class="label wip">In progress</span>
         <h3>EV &amp; Solar Hosting Capacity Study</h3>
         <p class="tools">OpenDSS · Python</p>
-        <p>A model of the IEEE 13-bus distribution feeder that tests how much EV charging and rooftop solar a neighbourhood grid can handle before voltages and transformers go out of limits, and which fixes raise that limit.</p>
+        <p>A model of the IEEE 13-bus distribution feeder that tests how much EV charging and rooftop solar a neighbourhood grid can handle, and which fixes raise that limit.</p>
       </article>
 
       <article class="card">
         <span class="label wip">In progress</span>
         <h3>Smart Power-Quality Monitor</h3>
         <p class="tools">ESP32 · CT clamp · Dashboard</p>
-        <p>A low-cost device that safely measures voltage, current, real power, power factor, and energy use for household loads, then logs it all to a live dashboard.</p>
-      </article>
-
-      <article class="card">
-        <span class="label">Personal project</span>
-        <h3>Arduino Electronics Portfolio</h3>
-        <p class="tools">PWM · Motor control · Sensing · Power regulation</p>
-        <p>28 circuits built and debugged from scratch, from PWM speed control and stepper drivers sized to motor current limits to voltage regulation across a shared supply, with each fault traced with a multimeter.</p>
-      </article>
-
-      <article class="card">
-        <span class="label">Design project</span>
-        <h3>Robotic Packing Claw</h3>
-        <p class="tools">Autodesk Inventor · Python · 3D printing · Quanser arm</p>
-        <p>Designed three mechanism prototypes in Inventor, 3D printed the final claw, and programmed the arm's motion in Python.</p>
+        <p>A low-cost device that safely measures voltage, current, real power, power factor, and energy use for household loads.</p>
       </article>
 
     </div>
@@ -178,9 +222,19 @@
     </div>
     <div class="skills">
       <div><h4>Hardware</h4><p>Soldering · Arduino prototyping · Motor control · Sensor interfacing · Power regulation · Multimeter debugging</p></div>
-      <div><h4>Software</h4><p>Python · MATLAB · Autodesk Inventor · Excel · 3D printing</p></div>
-      <div><h4>Education</h4><p>B.Eng. Electrical Engineering &amp; Management, McMaster University · Expected 2031 · GPA 10.5/12</p></div>
-      <div><h4>Awards</h4><p>Engineering Research Experience Award · McMaster Entrance Scholarship</p></div>
+      <div><h4>Software &amp; tools</h4><p>Python · MATLAB · Autodesk Inventor · AutoCAD · Ansys Granta · Excel · 3D printing</p></div>
+      <div><h4>Engineering &amp; professional</h4><p>Material evaluation · Data analysis · Quantitative research · Financial modelling · Proposal writing · Project and budget management</p></div>
+      <div><h4>Education</h4><p>B.Eng. Electrical Engineering &amp; Management, McMaster University · Expected 2031</p></div>
+      <div class="wide"><h4>Awards</h4>
+        <ul class="plain awards">
+          <li><span>McMaster Award of Excellence</span> Admitted to McMaster Engineering with a 98.33% average</li>
+          <li><span>Engineering Research Experience Award (EREA)</span> Offered to a select group of high-achieving incoming engineering students. It led to my first-year research position with faculty and a TRB-accepted paper</li>
+          <li><span>DECA Alumni Entrance Scholarship</span> Awarded for demonstrated leadership, plus extracurricular and volunteer involvement with DECA</li>
+          <li><span>Bob Erdman Scholarship</span></li>
+          <li><span>Francesca Brucculeri-Continenza Memorial Award</span></li>
+          <li><span>Business Subject Award</span></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -188,11 +242,10 @@
 <section id="contact" class="dark contact">
   <div class="wrap">
     <p class="kicker">Contact</p>
-    <h2>Let's build something.</h2>
+    <h2>Let's have a chat!</h2>
     <p class="lead">I'm looking for co-op roles in power distribution, grid modernization, and utilities.</p>
     <div class="btns center">
-      <a class="btn" href="mailto:tarasiua@mcmaster.ca">tarasiua@mcmaster.ca</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/-alexandertarasiuk" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://www.linkedin.com/in/-alexandertarasiuk" target="_blank" rel="noopener">Message me on LinkedIn</a>
     </div>
   </div>
 </section>
@@ -202,5 +255,6 @@
 <footer>
   <div class="wrap foot">© 2026 Alexander Tarasiuk <a href="#top">Back to top ↑</a></div>
 </footer>
+<script src="script.js"></script>
 </body>
 </html>

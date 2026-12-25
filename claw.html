@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Robotic End Effector for Order Fulfillment | Alexander Tarasiuk</title>
+<meta name="description" content="Alexander Tarasiuk, Electrical Engineering and Management student at McMaster University focused on power distribution and grid modernization.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html">
+      <span class="mono">AT</span>
+      <span class="brand-text"><strong>Alexander Tarasiuk</strong><small>Electrical Engineering</small></span>
+    </a>
+    <nav class="links">
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#work">Work</a>
+      <a href="index.html#publications">Research</a>
+      <a href="index.html#skills">Skills</a>
+    </nav>
+    <nav class="ext">
+      <a href="https://www.linkedin.com/in/-alexandertarasiuk" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="proj-hero hero" style="padding-bottom:80px">
+  <canvas class="grid-bg" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <a class="back" href="index.html#work">← All projects</a>
+    <p class="eyebrow"><span class="dash"></span>Design project · Sept 2025 — Dec 2025</p>
+    <h1>Robotic End Effector for Order Fulfillment</h1>
+    <p class="lead">A robotic claw for a Quanser Q-Arm, designed to stop failed pickups that slow down e-commerce order fulfillment and raise the cost per order.</p>
+    <div class="facts"><div><h4>Hardware</h4><p>Quanser Q-Arm</p></div><div><h4>Tools</h4><p>CAD, Python, 3D printing</p></div><div><h4>Iterations</h4><p>4 physical designs</p></div></div>
+  </div>
+</section>
+<section class="proj-body">
+  <div class="wrap prose">
+    <h2>The problem</h2>
+    <p>In automated order fulfillment, a failed pickup means a time delay and a higher cost per order. The goal was a claw that grips reliably, even when items sit at odd angles.</p>
+    <h2>Four iterations</h2>
+    <p>I sketched and built four physical designs, each one fixing what failed in the last:</p>
+    <ul>
+      <li><b>Five-prong design:</b> caused spatial issues</li>
+      <li><b>Three-prong redesign:</b> cut the mechanical load on the motor</li>
+      <li><b>Friction tape variant:</b> added medical friction tape to improve grip</li>
+      <li><b>Final two-prong design:</b> used sticky tack that <b>roughly doubled surface friction</b> and eliminated slipping at odd angles</li>
+    </ul>
+    <div class="photo-slot">CAD screenshots and photos coming soon</div>
+    <h2>The code</h2>
+    <p>I refined the arm's program into a cleaner structure, with standardised CSV formatting and function outputs. That way, each routine could be changed on its own without breaking the others.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot">© 2026 Alexander Tarasiuk <a href="index.html">Back to home ↑</a></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
