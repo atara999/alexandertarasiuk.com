@@ -51,7 +51,7 @@
   /* 6. Count-up stats */
   var nums = document.querySelectorAll('.num');
   function countUp(el){
-    var txt = el.textContent, m = txt.match(/^(\D*)(\d+)(.*)$/);
+    var txt = el.textContent, m = txt.match(/^()(\d+)(.*)$/);
     if (!m || reduce) return;
     var end = +m[2], start = end > 1000 ? end - 30 : 0, t0 = null;
     function step(t){
@@ -66,7 +66,7 @@
     var io2 = new IntersectionObserver(function(es){
       es.forEach(function(e){ if (e.isIntersecting){ countUp(e.target); io2.unobserve(e.target); } });
     }, {threshold: .6});
-    nums.forEach(function(n){ io2.observe(n); });
+    nums.forEach(function(n){ if (!n.hasAttribute('data-nocount')) io2.observe(n); });
   }
 
   /* 7. Rotating word in the hero headline */
@@ -142,6 +142,69 @@
       if (navigator.clipboard) navigator.clipboard.writeText(v).then(done, function(){});
     });
   });
+
+  /* 11. Project filters */
+  var fbtns = document.querySelectorAll('.filter'), cards = document.querySelectorAll('.cards .card');
+  fbtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      var f = b.getAttribute('data-filter');
+      fbtns.forEach(function(x){ x.classList.toggle('on', x === b); });
+      cards.forEach(function(c){
+        var show = f === 'all' || c.getAttribute('data-cat') === f;
+        c.classList.toggle('hide', !show);
+        c.classList.remove('pop');
+        if (show){ c.classList.add('in'); void c.offsetWidth; c.classList.add('pop'); }
+      });
+    });
+  });
+
+  /* 12. Apple-style: nav tightens on scroll */
+  function navState(){ document.body.classList.toggle('scrolled', window.scrollY > 40); }
+  window.addEventListener('scroll', navState, {passive:true}); navState();
+
+  /* 13. Scroll-scrubbed statement: words light up as you scroll */
+  var st = document.querySelector('.statement'), stx = document.querySelector('.statement-text');
+  if (st && stx){
+    var gold = ['invisible.','works,','engineer'];
+    stx.innerHTML = stx.textContent.trim().split(/\s+/).map(function(w){
+      return '<span class="w' + (gold.indexOf(w) > -1 ? ' gold' : '') + '">' + w + '</span>';
+    }).join(' ');
+    var ws = stx.querySelectorAll('.w');
+    function scrub(){
+      var r = st.getBoundingClientRect(), total = st.offsetHeight - window.innerHeight;
+      var p = Math.min(1, Math.max(0, -r.top / Math.max(1,total) * 1.15));
+      var n = Math.round(p * ws.length);
+      ws.forEach(function(w,i){ w.classList.toggle('lit', i < n); });
+    }
+    if (reduce){ ws.forEach(function(w){ w.classList.add('lit'); }); }
+    else { window.addEventListener('scroll', scrub, {passive:true}); scrub(); }
+  }
+
+  /* 14. Highlights carousel arrows */
+  var track = document.querySelector('.hl-track');
+  document.querySelectorAll('.hl-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      track.scrollBy({left: (+b.getAttribute('data-dir')) * 362, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+
+  /* 15. Cursor spotlight on cards */
+  document.querySelectorAll('.card, .hl-card').forEach(function(c){
+    c.addEventListener('mousemove', function(e){
+      var r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+
+  /* 16. Headings wipe in */
+  if ('IntersectionObserver' in window && !reduce){
+    var hs = document.querySelectorAll('section h2');
+    var io3 = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting){ e.target._h.classList.add('in'); io3.unobserve(e.target); } });
+    }, {threshold:.1});
+    hs.forEach(function(h){ h.classList.add('wipe'); h.parentNode._h = h; io3.observe(h.parentNode); });
+  }
 
   window.addEventListener('scroll', onScroll, {passive: true});
   onScroll();
